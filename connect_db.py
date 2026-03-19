@@ -1,6 +1,6 @@
 import psycopg2
 
-# Informations de connexion extraites de ton environnement
+# Informations de connexion
 DB_PARAMS = {
     "database": "chenil_v4",
     "host": "localhost",
